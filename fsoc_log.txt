@@ -1,0 +1,48 @@
+
+========== FSOC START 2026-12-11 16:52:27 ==========
+16:52:27 | main_thread started
+16:52:27 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
+16:52:27 | waiting for client.dll / engine2.dll ...
+16:52:27 | modules found, sleeping 1.5s for init
+16:52:29 | client.dll base = 0x7FFAE01D0000
+16:52:29 | engine2.dll base = 0x7FFAF50D0000
+16:52:29 | dwEntityList = 0x7FFAE28E45B0
+16:52:29 | dwLocalPlayerPawn = 0x7FFAE272EAB8
+16:52:29 | entity stride selected 0x70 (players found=0)
+16:52:29 | probe pawn=0x565B6921000 hp=100 team=3 life=0
+16:52:29 | probe sceneNode=0x565C6308C80
+16:52:29 | probe origin=-64.8 25.3 0.0
+16:52:29 | probe weaponServices=0x565C6621800 wep=P2000
+16:52:29 | probe entities: total=493 with_hp=9 T=9 CT=0 highest=925
+16:52:29 | config loaded
+16:52:29 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
+16:52:29 | menu created — INSERT toggle, END unload, drag to move
+16:52:29 | local pawn=0x565B6921000 hp=100 team=3 alive=1 weapon=P2000
+16:52:29 | players listed: 20 enemies: 20
+16:52:31 | menu hidden
+16:52:31 | aim target=0x5660F7A2000 wrote=1 fov=85.7 aim=(41.8,-21.2) head=(1.0,-0.2,1.0)
+16:52:32 | aim target=0x565E3205800 wrote=1 fov=1.8 aim=(41.8,-21.2) head=(1.0,-0.2,1.0)
+16:52:33 | aim target=0x5660F7A2000 wrote=1 fov=0.1 aim=(41.8,-21.2) head=(1.0,-0.3,1.0)
+16:52:34 | aim target=0x565E3205800 wrote=1 fov=0.5 aim=(22.5,-21.1) head=(1.0,-0.2,1.0)
+16:52:34 | local pawn=0x565B6921000 hp=100 team=3 alive=1 weapon=P2000
+16:52:34 | players listed: 20 enemies: 20
+16:52:35 | aim target=0x5660F7A2000 wrote=1 fov=0.5 aim=(10.4,-13.7) head=(1.0,-0.3,1.0)
+16:52:36 | aim target=0x5660F7A2000 wrote=1 fov=0.7 aim=(10.6,-10.9) head=(1.0,-0.2,1.0)
+16:52:37 | aim target=0x56601ECF800 wrote=1 fov=0.1 aim=(9.8,-43.4) head=(1.0,0.0,1.0)
+16:52:38 | aim target=0x56601ECF800 wrote=1 fov=0.0 aim=(9.8,-43.5) head=(1.0,0.0,1.0)
+16:52:39 | local pawn=0x565B6921000 hp=100 team=3 alive=1 weapon=P2000
+16:52:39 | players listed: 20 enemies: 20
+16:52:39 | aim target=0x56601ECF800 wrote=1 fov=0.0 aim=(9.8,-43.5) head=(1.0,0.1,1.0)
+16:52:40 | aim target=0x56601ECF800 wrote=1 fov=0.0 aim=(9.8,-43.5) head=(1.0,0.2,1.0)
+16:52:41 | aim target=0x56601ECF800 wrote=1 fov=0.0 aim=(9.8,-43.5) head=(1.0,0.1,1.0)
+16:52:42 | aim target=0x56601ECF800 wrote=1 fov=0.0 aim=(9.8,-43.5) head=(1.0,0.0,1.0)
+16:52:43 | aim target=0x56601ECF800 wrote=1 fov=0.0 aim=(9.8,-43.5) head=(1.0,0.2,1.0)
+16:52:44 | local pawn=0x565B6921000 hp=100 team=3 alive=1 weapon=P2000
+16:52:44 | players listed: 20 enemies: 20
+16:52:44 | aim target=0x56601ECF800 wrote=1 fov=0.0 aim=(9.8,-43.5) head=(1.0,0.2,1.0)
+16:52:45 | aim target=0x56601ECF800 wrote=1 fov=0.0 aim=(9.8,-43.5) head=(1.0,-0.0,1.0)
+16:52:48 | local pawn=0x565B6921000 hp=100 team=3 alive=1 weapon=P2000
+16:52:48 | players listed: 20 enemies: 20
+16:52:50 | END pressed — unloading
+16:52:50 | shutting down
+========== FSOC STOP ==========
