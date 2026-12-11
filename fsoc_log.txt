@@ -1,17 +1,145 @@
 
-========== FSOC START 2026-12-11 17:03:11 ==========
-17:03:11 | main_thread started
-17:03:11 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
-17:03:11 | waiting for client.dll / engine2.dll ...
-17:03:11 | modules found, sleeping 1.5s for init
-17:03:12 | client.dll base = 0x7FFAE01D0000
-17:03:12 | engine2.dll base = 0x7FFAF50D0000
-17:03:12 | dwEntityList = 0x7FFAE28E45B0
-17:03:12 | dwLocalPlayerPawn = 0x7FFAE272EAB8
-17:03:12 | entity stride selected 0x70 (players found=0)
-17:03:13 | probe pawn=0x565B6921000 hp=100 team=3 life=0
-17:03:13 | probe sceneNode=0x565C6308C80
-17:03:13 | probe abs=-189.8 -12.1 0.0 | bone6=-nan 0.0 0.0 | aimHead=-189.8 -12.1 64.0
-17:03:13 | probe weaponServices=0x565C6621800 wep=M4A4
-17:03:13 | probe entities: total=490 with_hp=9 T=9 CT=0 highest=925
-17:03:13 | config loaded
+========== FSOC START 2026-12-11 17:08:51 ==========
+17:08:51 | main_thread started
+17:08:51 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
+17:08:51 | waiting for client.dll / engine2.dll ...
+17:08:51 | modules found, sleeping 1.5s for init
+17:08:52 | client.dll base = 0x7FFAE0180000
+17:08:52 | engine2.dll base = 0x7FFAF4ED0000
+17:08:52 | dwEntityList = 0x7FFAE28945B0
+17:08:52 | dwLocalPlayerPawn = 0x7FFAE26DEAB8
+17:08:52 | entity stride selected 0x70 (players found=0)
+17:08:53 | probe pawn=0x5D85570E000 hp=100 team=3 life=0
+17:08:53 | probe sceneNode=0x5D861895880
+17:08:53 | probe abs=0.0 0.0 0.0 | bone6=-nan 0.0 0.0 | aimHead=0.0 0.0 0.0
+17:08:53 | probe weaponServices=0x5D861B28000 wep=AK47
+17:08:53 | probe entities: total=469 with_hp=1 T=1 CT=0 highest=892
+17:08:53 | config loaded
+17:08:53 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
+17:08:53 | menu created — INSERT toggle, END unload, drag to move
+17:08:53 | timer 1ms
+17:08:53 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=AK47
+17:08:53 | players listed: 12 enemies: 12
+17:08:55 | menu hidden
+17:08:56 | aim target=0x5D893273800 wrote=1 fov=4.4 aim=(-0.0,10.3) head=(448.0,128.0,64.0)
+17:08:57 | aim target=0x5D892DB1800 wrote=1 fov=0.0 aim=(-0.0,-17.9) head=(1152.0,-256.0,64.0)
+17:08:58 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=AK47
+17:08:58 | players listed: 10 enemies: 10
+17:08:58 | aim target=0x5D893F35000 wrote=1 fov=0.0 aim=(-0.0,-164.8) head=(-448.0,-128.0,64.0)
+17:08:59 | aim target=0x5D894BD7000 wrote=1 fov=0.0 aim=(-0.0,112.6) head=(-256.0,1152.0,64.0)
+17:09:00 | aim target=0x5D893F35000 wrote=1 fov=0.0 aim=(-0.0,-4.9) head=(768.0,0.0,64.0)
+17:09:01 | aim target=0x5D892DB1800 wrote=1 fov=0.0 aim=(-0.0,-2.9) head=(1152.0,0.0,64.0)
+17:09:02 | aim target=0x5D8959F6800 wrote=1 fov=0.0 aim=(-0.0,39.5) head=(1152.0,832.0,64.0)
+17:09:03 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=AK47
+17:09:03 | players listed: 10 enemies: 10
+17:09:05 | aim target=0x5D894BD7000 wrote=1 fov=4.3 aim=(-0.0,110.8) head=(0.0,768.0,64.0)
+17:09:06 | aim target=0x5D894BD7000 wrote=1 fov=0.2 aim=(-0.0,88.8) head=(0.0,768.0,64.0)
+17:09:07 | aim target=0x5D894BD7000 wrote=1 fov=0.0 aim=(-0.0,74.6) head=(0.0,768.0,64.0)
+17:09:08 | aim target=0x5D893273800 wrote=1 fov=0.0 aim=(-0.0,-157.4) head=(-768.0,-0.0,64.0)
+17:09:08 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=DEAGLE
+17:09:08 | players listed: 11 enemies: 11
+17:09:09 | aim target=0x5D894424800 wrote=1 fov=0.0 aim=(-0.0,115.4) head=(-512.0,1152.0,64.0)
+17:09:10 | aim target=0x5D894424800 wrote=1 fov=0.0 aim=(-1.1,115.4) head=(-512.0,1152.0,64.0)
+17:09:11 | aim target=0x5D893273800 wrote=1 fov=0.7 aim=(-0.0,-126.5) head=(-576.0,-384.0,64.0)
+17:09:12 | aim target=0x5D893273800 wrote=1 fov=0.2 aim=(-0.0,-136.7) head=(-576.0,-384.0,64.0)
+17:09:13 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=AUG
+17:09:13 | players listed: 12 enemies: 12
+17:09:18 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:18 | players listed: 12 enemies: 12
+17:09:23 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:23 | players listed: 12 enemies: 12
+17:09:23 | aim target=0x5D894424800 wrote=1 fov=39.4 aim=(-0.0,71.8) head=(512.0,1152.0,64.0)
+17:09:23 | aim held: no target fov=90.0 closest=95.3 eye=(124.7,120.7,64.0)
+17:09:24 | aim target=0x5D894424800 wrote=1 fov=34.7 aim=(-0.0,20.9) head=(1152.0,512.0,64.0)
+17:09:25 | aim target=0x5D894424800 wrote=1 fov=0.0 aim=(-0.0,20.9) head=(1152.0,512.0,64.0)
+17:09:25 | aim held: no target fov=90.0 closest=127.5 eye=(124.7,120.7,64.0)
+17:09:26 | aim held: no target fov=90.0 closest=117.3 eye=(124.7,120.7,64.0)
+17:09:27 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:27 | players listed: 12 enemies: 12
+17:09:28 | aim held: no target fov=90.0 closest=90.4 eye=(124.7,120.7,64.0)
+17:09:30 | aim target=0x5D894424800 wrote=1 fov=6.8 aim=(-0.0,-69.6) head=(384.0,-576.0,64.0)
+17:09:31 | aim target=0x5D893273800 wrote=1 fov=0.0 aim=(-0.0,-144.2) head=(-576.0,-384.0,64.0)
+17:09:32 | aim target=0x5D892DB1800 wrote=1 fov=0.0 aim=(-0.0,-163.6) head=(-1152.0,-256.0,64.0)
+17:09:32 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:32 | players listed: 8 enemies: 8
+17:09:32 | aim held: no target fov=90.0 closest=90.1 eye=(124.7,120.7,64.0)
+17:09:33 | aim target=0x5D892DB1800 wrote=1 fov=89.6 aim=(-0.0,-31.1) head=(960.0,-384.0,64.0)
+17:09:34 | aim target=0x5D894BD7000 wrote=1 fov=0.0 aim=(-0.0,-31.6) head=(1152.0,-512.0,64.0)
+17:09:35 | aim target=0x5D892DB1800 wrote=1 fov=0.0 aim=(-0.0,166.4) head=(-960.0,384.0,64.0)
+17:09:36 | aim target=0x5D894BD7000 wrote=1 fov=0.0 aim=(-0.0,121.2) head=(-384.0,960.0,64.0)
+17:09:37 | aim target=0x5D88C636000 wrote=1 fov=0.0 aim=(-0.0,163.1) head=(-1152.9,510.0,64.0)
+17:09:37 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:37 | players listed: 8 enemies: 8
+17:09:38 | aim target=0x5D893766800 wrote=1 fov=0.0 aim=(-0.0,-89.8) head=(128.0,-960.0,64.0)
+17:09:39 | aim target=0x5D893F35000 wrote=1 fov=0.0 aim=(-0.0,-115.2) head=(-384.0,-960.0,64.0)
+17:09:40 | aim held: no target fov=90.0 closest=132.7 eye=(124.7,120.7,64.0)
+17:09:40 | aim target=0x5D893766800 wrote=1 fov=0.0 aim=(-0.0,179.6) head=(-960.0,128.0,64.0)
+17:09:41 | aim target=0x5D8959F6800 wrote=1 fov=0.0 aim=(-0.0,171.4) head=(-768.0,256.0,64.0)
+17:09:42 | aim target=0x5D892DB1800 wrote=1 fov=0.0 aim=(-0.0,156.3) head=(-768.0,512.0,64.0)
+17:09:42 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:42 | players listed: 10 enemies: 10
+17:09:43 | aim target=0x5D8959F6800 wrote=1 fov=0.0 aim=(-0.0,-66.5) head=(512.0,-768.0,64.0)
+17:09:44 | aim target=0x5D893766800 wrote=1 fov=0.0 aim=(-0.0,-112.6) head=(-256.0,-768.0,64.0)
+17:09:45 | aim target=0x5D894929000 wrote=1 fov=0.1 aim=(-0.0,-114.7) head=(-512.0,-1152.0,64.0)
+17:09:46 | aim target=0x5D893273800 wrote=1 fov=0.0 aim=(-0.0,92.9) head=(-256.0,768.0,64.0)
+17:09:47 | aim target=0x5D893766800 wrote=1 fov=0.0 aim=(-0.0,140.7) head=(-576.0,128.0,64.0)
+17:09:47 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:47 | players listed: 7 enemies: 7
+17:09:48 | aim target=0x5D8959F6800 wrote=1 fov=0.0 aim=(-0.0,97.9) head=(-128.0,576.0,64.0)
+17:09:49 | aim target=0x5D894424800 wrote=1 fov=0.0 aim=(-0.0,108.2) head=(-256.0,448.0,64.0)
+17:09:50 | aim target=0x5D894424800 wrote=1 fov=0.1 aim=(-0.0,106.4) head=(-256.0,448.0,64.0)
+17:09:51 | aim target=0x5D893766800 wrote=1 fov=0.1 aim=(-0.0,-34.5) head=(448.0,-256.0,64.0)
+17:09:52 | aim target=0x5D893273800 wrote=1 fov=0.0 aim=(-0.0,54.0) head=(256.0,448.0,64.0)
+17:09:52 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:52 | players listed: 7 enemies: 7
+17:09:53 | aim target=0x5D8959F6800 wrote=1 fov=0.1 aim=(-0.0,167.6) head=(-448.0,256.0,64.0)
+17:09:54 | aim target=0x5D894BD7000 wrote=1 fov=0.1 aim=(-0.0,-169.7) head=(-448.0,128.0,64.0)
+17:09:55 | aim target=0x5D8959F6800 wrote=1 fov=0.1 aim=(-0.0,-147.9) head=(-1152.0,-512.0,64.0)
+17:09:56 | aim held: no target fov=90.0 closest=106.5 eye=(-240.2,151.2,64.0)
+17:09:56 | aim target=0x5D894929000 wrote=1 fov=59.8 aim=(-0.0,60.8) head=(-128.0,448.0,64.0)
+17:09:57 | aim target=0x5D893273800 wrote=1 fov=0.0 aim=(-0.0,-81.8) head=(0.0,-1152.0,64.0)
+17:09:57 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:09:57 | players listed: 9 enemies: 9
+17:09:58 | aim target=0x5D894929000 wrote=1 fov=0.0 aim=(-0.0,146.1) head=(-1152.0,832.0,64.0)
+17:09:59 | aim target=0x5D8950DB800 wrote=1 fov=0.0 aim=(-0.0,-32.2) head=(576.0,-384.0,64.0)
+17:10:02 | aim target=0x5D893A14800 wrote=1 fov=24.3 aim=(-0.0,6.0) head=(1152.0,256.0,64.0)
+17:10:02 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:10:02 | players listed: 11 enemies: 11
+17:10:03 | aim target=0x5D894BD7000 wrote=1 fov=0.0 aim=(-0.0,-6.6) head=(1152.0,0.0,64.0)
+17:10:04 | aim target=0x5D893766800 wrote=1 fov=0.0 aim=(-0.0,-161.3) head=(-1152.0,-256.0,64.0)
+17:10:05 | aim target=0x5D893A14800 wrote=1 fov=0.0 aim=(-0.0,63.3) head=(512.0,1152.0,64.0)
+17:10:06 | aim target=0x5D893273800 wrote=1 fov=0.0 aim=(-0.0,52.3) head=(640.0,960.0,64.0)
+17:10:07 | aim target=0x5D892DB1800 wrote=1 fov=0.0 aim=(-0.0,-0.3) head=(960.0,128.0,64.0)
+17:10:08 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:10:08 | players listed: 6 enemies: 6
+17:10:08 | aim target=0x5D893766800 wrote=1 fov=0.0 aim=(-0.0,-68.3) head=(512.0,-1152.0,64.0)
+17:10:09 | aim target=0x5D893273800 wrote=1 fov=0.0 aim=(-0.0,114.9) head=(-384.0,960.0,64.0)
+17:10:10 | aim target=0x5D895581800 wrote=1 fov=0.0 aim=(-0.0,-164.8) head=(-960.0,-128.0,64.0)
+17:10:11 | aim target=0x5D893A14800 wrote=1 fov=0.0 aim=(-0.0,-109.3) head=(-384.0,-960.0,64.0)
+17:10:12 | aim target=0x5D894424800 wrote=1 fov=0.0 aim=(-0.0,14.6) head=(960.0,384.0,64.0)
+17:10:12 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:10:12 | players listed: 7 enemies: 7
+17:10:13 | aim target=0x5D894424800 wrote=1 fov=0.0 aim=(-0.0,14.6) head=(960.0,384.0,64.0)
+17:10:14 | aim target=0x5D895581800 wrote=1 fov=0.0 aim=(-0.0,153.8) head=(-768.0,512.0,64.0)
+17:10:15 | aim target=0x5D894424800 wrote=1 fov=0.0 aim=(-0.0,26.2) head=(768.0,512.0,64.0)
+17:10:17 | aim target=0x5D8950DB800 wrote=1 fov=33.5 aim=(-0.0,-119.6) head=(-512.0,-768.0,64.0)
+17:10:17 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:10:17 | players listed: 7 enemies: 7
+17:10:18 | aim target=0x5D893273800 wrote=1 fov=0.0 aim=(-0.0,112.0) head=(-256.0,768.0,64.0)
+17:10:18 | aim held: no target fov=90.0 closest=106.9 eye=(-0.1,133.3,64.0)
+17:10:19 | aim held: no target fov=90.0 closest=98.3 eye=(-0.1,133.3,64.0)
+17:10:19 | aim target=0x5D893273800 wrote=1 fov=23.0 aim=(-0.0,129.1) head=(-256.0,448.0,64.0)
+17:10:20 | aim target=0x5D894929000 wrote=1 fov=0.0 aim=(-0.0,-24.4) head=(576.0,-128.0,64.0)
+17:10:21 | aim target=0x5D894424800 wrote=1 fov=0.0 aim=(-0.0,-139.0) head=(-448.0,-256.0,64.0)
+17:10:22 | aim target=0x5D892DB1800 wrote=1 fov=0.0 aim=(-0.0,-41.0) head=(448.0,-256.0,64.0)
+17:10:22 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:10:22 | players listed: 10 enemies: 10
+17:10:23 | aim held: no target fov=90.0 closest=107.9 eye=(-0.1,133.3,64.0)
+17:10:27 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:10:27 | players listed: 11 enemies: 11
+17:10:31 | aim target=0x5D895581800 wrote=1 fov=12.4 aim=(-0.0,-75.7) head=(256.0,-448.0,64.0)
+17:10:32 | local pawn=0x5D85570E000 hp=100 team=3 alive=1 weapon=M4A4
+17:10:32 | players listed: 12 enemies: 12
+17:10:34 | END pressed — unloading
+17:10:34 | shutting down
+========== FSOC STOP ==========
