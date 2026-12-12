@@ -1,30 +1,100 @@
 
-========== FSOC START 2026-12-12 20:29:17 ==========
-20:29:17 | main_thread started
-20:29:17 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
-20:29:17 | waiting for client.dll / engine2.dll ...
-20:29:17 | modules found, sleeping 1.5s for init
-20:29:19 | client.dll base = 0x7FFB5ABF0000
-20:29:19 | engine2.dll base = 0x7FFB6FE20000
-20:29:19 | dwEntityList = 0x7FFB5D3045B0
-20:29:19 | dwLocalPlayerPawn = 0x7FFB5D14EAB8
-20:29:19 | entity stride selected 0x70 (players found=0)
-20:29:19 | probe pawn=0x351EB0F3800 hp=100 team=3 life=0
-20:29:19 | probe sceneNode=0x351C38AF080
-20:29:19 | probe abs=-152.9 -334.9 45.0 | b6=-155.7 -335.4 105.2 | b7=-155.4 -330.9 108.7 | aimHead=-155.4 -330.9 108.7
-20:29:19 | probe bones b0=-152.9 -334.9 45.0 | b8=-156.6 -333.7 101.7 | b9=-163.3 -334.7 101.2
-20:29:19 | probe legs b22=-142.4 -342.8 49.4 | b23=-155.4 -338.5 99.5 | b24=-159.6 -320.6 103.3 | b25=-157.9 -328.0 109.5
-20:29:19 | probe weaponServices=0x351C3BE2000 wep=M4A4
-20:29:19 | probe entities: total=468 with_hp=1 T=1 CT=0 highest=892
-20:29:19 | config loaded
-20:29:19 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
-20:29:19 | menu created — INSERT toggle, END unload, drag to move
-20:29:19 | timer 1ms
-20:29:19 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=M4A4
-20:29:19 | players listed: 12 enemies: 12
-20:29:20 | menu hidden
-20:29:26 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=M4A4
-20:29:26 | players listed: 12 enemies: 12
-20:29:32 | END pressed — unloading
-20:29:32 | shutting down
-========== FSOC STOP ==========
+========== FSOC START 2026-12-12 20:33:27 ==========
+20:33:27 | main_thread started
+20:33:27 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
+20:33:27 | waiting for client.dll / engine2.dll ...
+20:33:27 | modules found, sleeping 1.5s for init
+20:33:28 | client.dll base = 0x7FFB5ABF0000
+20:33:28 | engine2.dll base = 0x7FFB6FE20000
+20:33:28 | dwEntityList = 0x7FFB5D3045B0
+20:33:28 | dwLocalPlayerPawn = 0x7FFB5D14EAB8
+20:33:28 | entity stride selected 0x70 (players found=0)
+20:33:29 | probe pawn=0x351EB0F3800 hp=100 team=3 life=0
+20:33:29 | probe sceneNode=0x351C38AF080
+20:33:29 | probe abs=6.4 -115.3 0.0 | b6=6.6 -118.5 59.7 | b7=2.1 -119.0 63.4 | aimHead=2.1 -119.0 63.4
+20:33:29 | bones 0=(0,0,0) 1=(6,-1,38) 2=(6,-1,39) 3=(5,-1,43) 4=(4,-1,48) 5=(3,-2,54) 6=(0,-3,60)
+20:33:29 | bones 7=(-4,-4,63) 8=(-1,-4,56) 9=(-0,-11,56) 10=(-6,-17,47) 11=(-16,-11,49) 12=(-2,-2,56) 13=(-0,5,58)
+20:33:29 | bones 14=(-3,11,49) 15=(-8,1,48) 16=(9,6,52) 17=(6,-5,35) 18=(-6,-6,21) 19=(-8,-2,5) 20=(4,3,34)
+20:33:29 | bones 21=(11,3,18) 22=(26,2,11) 23=(3,-2,54) 24=(-12,-4,53) 25=(-7,-7,64) 26=(-8,-4,64) 27=(-731,-688,0)
+20:33:29 | bones 28=(2,-3,63)
+20:33:29 | probe weaponServices=0x351C3BE2000 wep=AK47
+20:33:29 | probe entities: total=468 with_hp=1 T=1 CT=0 highest=892
+20:33:29 | config loaded
+20:33:29 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
+20:33:29 | menu created — INSERT toggle, END unload, drag to move
+20:33:29 | timer 1ms
+20:33:29 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:33:29 | players listed: 12 enemies: 12
+20:33:30 | menu hidden
+20:33:36 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:33:36 | players listed: 12 enemies: 12
+20:33:36 | aim target=0x35234E53000 wrote=1 fov=71.4 aim=(-0.0,48.1) head=(-127.1,444.5,64.1)
+20:33:37 | aim target=0x35233B9F000 wrote=1 fov=0.0 aim=(-0.0,169.5) head=(-572.3,381.3,64.0)
+20:33:38 | aim target=0x35234030000 wrote=1 fov=0.0 aim=(-0.0,74.0) head=(-0.3,1147.4,64.1)
+20:33:39 | aim target=0x352352D9800 wrote=1 fov=42.7 aim=(0.0,168.2) head=(-1147.3,509.3,64.0)
+20:33:43 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:33:43 | players listed: 12 enemies: 12
+20:33:47 | menu shown
+20:33:50 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:33:50 | players listed: 12 enemies: 12
+20:33:55 | menu hidden
+20:33:57 | aim target=0x35234614800 wrote=1 fov=44.6 aim=(-0.1,140.3) head=(-444.5,126.9,64.2)
+20:33:57 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:33:57 | players listed: 11 enemies: 11
+20:33:58 | aim target=0x35234030000 wrote=1 fov=0.2 aim=(-0.0,-174.0) head=(-763.5,-0.1,64.1)
+20:33:59 | aim target=0x352356EC800 wrote=1 fov=0.1 aim=(-0.0,-99.1) head=(-381.4,-572.2,64.1)
+20:34:00 | aim target=0x352352D9800 wrote=1 fov=0.0 aim=(-0.0,153.7) head=(-1147.9,510.1,64.1)
+20:34:01 | aim target=0x351F5E4C000 wrote=1 fov=0.0 aim=(-0.1,-4.3) head=(763.7,0.2,64.3)
+20:34:05 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:34:05 | players listed: 12 enemies: 12
+20:34:06 | menu shown
+20:34:11 | menu hidden
+20:34:12 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:34:12 | players listed: 12 enemies: 12
+20:34:20 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:34:20 | players listed: 12 enemies: 12
+20:34:27 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:34:27 | players listed: 12 enemies: 12
+20:34:34 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:34:34 | players listed: 12 enemies: 12
+20:34:41 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:34:41 | players listed: 12 enemies: 12
+20:34:48 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:34:48 | players listed: 12 enemies: 12
+20:34:55 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:34:55 | players listed: 12 enemies: 12
+20:35:02 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:02 | players listed: 12 enemies: 12
+20:35:04 | aim target=0x351F5E4C000 wrote=1 fov=17.6 aim=(-0.0,3.1) head=(763.4,0.1,64.2)
+20:35:09 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:09 | players listed: 12 enemies: 12
+20:35:16 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:16 | players listed: 12 enemies: 12
+20:35:23 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:23 | players listed: 12 enemies: 12
+20:35:30 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:30 | players listed: 12 enemies: 12
+20:35:37 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:37 | players listed: 12 enemies: 12
+20:35:44 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:44 | players listed: 12 enemies: 12
+20:35:51 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:51 | players listed: 12 enemies: 12
+20:35:58 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:35:58 | players listed: 12 enemies: 12
+20:36:05 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:36:05 | players listed: 12 enemies: 12
+20:36:12 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:36:12 | players listed: 12 enemies: 12
+20:36:19 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:36:19 | players listed: 12 enemies: 12
+20:36:26 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:36:26 | players listed: 12 enemies: 12
+20:36:33 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:36:33 | players listed: 12 enemies: 12
+20:36:40 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:36:40 | players listed: 12 enemies: 12
+20:36:47 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:36:47 | players listed: 12 enemies: 12
+20:36:54 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
+20:36:54 | players listed: 12 enemies: 12
