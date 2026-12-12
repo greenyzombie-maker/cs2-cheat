@@ -1,52 +1,52 @@
 
-========== FSOC START 2026-12-12 17:58:01 ==========
-17:58:01 | main_thread started
-17:58:01 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_fixed\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
-17:58:01 | waiting for client.dll / engine2.dll ...
-17:58:01 | modules found, sleeping 1.5s for init
-17:58:02 | client.dll base = 0x7FFAE8C40000
-17:58:02 | engine2.dll base = 0x7FFAFC110000
-17:58:02 | dwEntityList = 0x7FFAEB3545B0
-17:58:02 | dwLocalPlayerPawn = 0x7FFAEB19EAB8
-17:58:02 | entity stride selected 0x70 (players found=0)
-17:58:03 | probe pawn=0x44E5A9FE000 hp=100 team=3 life=0
-17:58:03 | probe sceneNode=0x44EAEFE3C80
-17:58:03 | probe abs=-115.0 -306.2 0.0 | bone6=-113.7 -308.0 59.6 | aimHead=-117.3 -310.4 63.4
-17:58:03 | probe weaponServices=0x44EAEF8A800 wep=M4A4
-17:58:03 | probe entities: total=469 with_hp=1 T=1 CT=0 highest=892
-17:58:03 | config loaded
-17:58:03 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
-17:58:03 | menu created — INSERT toggle, END unload, drag to move
-17:58:03 | timer 1ms
-17:58:03 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:03 | players listed: 12 enemies: 12
-17:58:05 | menu hidden
-17:58:08 | aim target=0x44EEF4CA000 wrote=1 fov=3.4 aim=(-0.1,-176.7) head=(-444.7,-127.3,64.2)
-17:58:08 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:08 | players listed: 11 enemies: 11
-17:58:09 | aim target=0x44EEEC7A000 wrote=1 fov=0.1 aim=(0.0,-91.0) head=(-254.7,-1147.5,64.0)
-17:58:10 | aim target=0x44EA66BA800 wrote=1 fov=0.1 aim=(-0.0,-63.3) head=(129.4,-956.8,64.2)
-17:58:11 | aim target=0x44EEE208000 wrote=1 fov=0.0 aim=(-0.0,17.8) head=(959.3,130.6,64.8)
-17:58:11 | aim held: no target fov=90.0 closest=107.1 eye=(-147.8,-156.0,64.0)
-17:58:12 | aim target=0x44EEE208000 wrote=1 fov=11.5 aim=(-0.0,134.8) head=(-961.9,647.2,64.7)
-17:58:13 | aim target=0x44EEF96C800 wrote=1 fov=0.1 aim=(0.0,-101.4) head=(-381.9,-955.7,64.0)
-17:58:13 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:13 | players listed: 10 enemies: 10
-17:58:14 | aim target=0x44EEF4CA000 wrote=1 fov=0.0 aim=(-0.0,-109.8) head=(-637.4,-956.1,64.1)
-17:58:18 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:18 | players listed: 12 enemies: 12
-17:58:23 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:23 | players listed: 12 enemies: 12
-17:58:28 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:28 | players listed: 12 enemies: 12
-17:58:33 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:33 | players listed: 12 enemies: 12
-17:58:38 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:38 | players listed: 12 enemies: 12
-17:58:43 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:43 | players listed: 12 enemies: 12
-17:58:48 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
-17:58:48 | players listed: 12 enemies: 12
-17:58:49 | END pressed — unloading
-17:58:49 | shutting down
+========== FSOC START 2026-12-12 18:03:32 ==========
+18:03:32 | main_thread started
+18:03:32 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
+18:03:32 | waiting for client.dll / engine2.dll ...
+18:03:32 | modules found, sleeping 1.5s for init
+18:03:34 | client.dll base = 0x7FFAE8C40000
+18:03:34 | engine2.dll base = 0x7FFAFC110000
+18:03:34 | dwEntityList = 0x7FFAEB3545B0
+18:03:34 | dwLocalPlayerPawn = 0x7FFAEB19EAB8
+18:03:34 | entity stride selected 0x70 (players found=0)
+18:03:34 | probe pawn=0x44E5A9FE000 hp=100 team=3 life=0
+18:03:34 | probe sceneNode=0x44EAEFE3C80
+18:03:34 | probe abs=275.6 294.8 0.0 | b6=1.0 0.4 1.0 | b7=0.4 1.0 -0.6 | aimHead=0.4 1.0 -0.6
+18:03:34 | probe bones b0=1.0 0.9 1.0 | b8=1.0 -0.8 1.0 | b22=1.0 -0.7 1.0
+18:03:34 | probe weaponServices=0x44EAEF8A800 wep=M4A4
+18:03:34 | probe entities: total=469 with_hp=1 T=1 CT=0 highest=892
+18:03:34 | config loaded
+18:03:34 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
+18:03:34 | menu created — INSERT toggle, END unload, drag to move
+18:03:34 | timer 1ms
+18:03:34 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
+18:03:34 | players listed: 12 enemies: 12
+18:03:39 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
+18:03:39 | players listed: 12 enemies: 12
+18:03:44 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
+18:03:44 | players listed: 12 enemies: 12
+18:03:46 | aim held: no target fov=90.0 closest=99.6 eye=(71.7,-287.9,64.0)
+18:03:47 | aim target=0x44EF22F2000 wrote=1 fov=80.5 aim=(12.6,97.4) head=(0.3,1.0,-0.4)
+18:03:48 | aim target=0x44EEF189000 wrote=1 fov=1.8 aim=(20.3,89.1) head=(0.4,1.0,-0.5)
+18:03:49 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
+18:03:49 | players listed: 12 enemies: 12
+18:03:49 | aim target=0x44EEF189000 wrote=1 fov=0.3 aim=(20.0,56.5) head=(0.4,1.0,-0.5)
+18:03:51 | aim target=0x44EEF189000 wrote=1 fov=5.1 aim=(56.0,69.1) head=(0.4,1.0,-0.5)
+18:03:52 | aim target=0x44EEF189000 wrote=1 fov=0.9 aim=(29.1,69.1) head=(0.4,1.0,-0.5)
+18:03:53 | aim target=0x44EEF189000 wrote=1 fov=0.2 aim=(10.9,71.2) head=(0.4,1.0,-0.5)
+18:03:54 | aim target=0x44EF22F2000 wrote=1 fov=0.5 aim=(10.8,106.4) head=(0.2,1.0,-0.4)
+18:03:54 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
+18:03:54 | players listed: 12 enemies: 12
+18:03:55 | aim target=0x44EF22F2000 wrote=1 fov=0.1 aim=(10.2,117.3) head=(0.2,1.0,-0.4)
+18:03:56 | aim target=0x44EF22F2000 wrote=1 fov=0.1 aim=(10.0,130.2) head=(0.2,1.0,-0.4)
+18:03:57 | aim target=0x44EEFE5C000 wrote=1 fov=0.6 aim=(10.9,144.1) head=(0.1,1.0,-0.2)
+18:03:58 | aim target=0x44EEFE5C000 wrote=1 fov=1.4 aim=(17.2,173.3) head=(0.1,1.0,-0.2)
+18:03:59 | aim target=0x44EEFE5C000 wrote=1 fov=0.3 aim=(17.2,176.9) head=(0.1,1.0,-0.2)
+18:04:00 | local pawn=0x44E5A9FE000 hp=100 team=3 alive=1 weapon=M4A4
+18:04:00 | players listed: 12 enemies: 12
+18:04:00 | aim target=0x44EEFE5C000 wrote=1 fov=0.0 aim=(17.2,176.9) head=(0.1,1.0,-0.2)
+18:04:01 | aim target=0x44EEFE5C000 wrote=1 fov=1.5 aim=(17.2,176.9) head=(0.1,1.0,-0.2)
+18:04:02 | aim target=0x44EEFE5C000 wrote=1 fov=0.7 aim=(17.2,176.9) head=(0.1,1.0,-0.2)
+18:04:03 | END pressed — unloading
+18:04:03 | shutting down
 ========== FSOC STOP ==========
