@@ -1,44 +1,30 @@
 
-========== FSOC START 2026-12-12 20:25:33 ==========
-20:25:33 | main_thread started
-20:25:33 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
-20:25:33 | waiting for client.dll / engine2.dll ...
-20:25:33 | modules found, sleeping 1.5s for init
-20:25:34 | client.dll base = 0x7FFB5ABF0000
-20:25:34 | engine2.dll base = 0x7FFB6FE20000
-20:25:34 | dwEntityList = 0x7FFB5D3045B0
-20:25:34 | dwLocalPlayerPawn = 0x7FFB5D14EAB8
-20:25:34 | entity stride selected 0x70 (players found=0)
-20:25:35 | probe pawn=0x351EB0F3800 hp=100 team=3 life=0
-20:25:35 | probe sceneNode=0x351C38AF080
-20:25:35 | probe abs=298.7 194.2 0.0 | b6=301.0 195.9 60.7 | b7=305.1 193.9 64.2 | aimHead=305.1 193.9 64.2
-20:25:35 | probe bones b0=298.7 194.2 0.0 | b8=302.9 195.9 57.2 | b22=298.0 193.0 4.2
-20:25:35 | probe weaponServices=0x351C3BE2000 wep=AWP
-20:25:35 | probe entities: total=455 with_hp=1 T=1 CT=0 highest=892
-20:25:35 | config loaded
-20:25:35 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
-20:25:35 | menu created — INSERT toggle, END unload, drag to move
-20:25:35 | timer 1ms
-20:25:35 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AWP
-20:25:35 | players listed: 12 enemies: 12
-20:25:37 | menu hidden
-20:25:42 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=M4A4
-20:25:42 | players listed: 12 enemies: 12
-20:25:45 | aim target=0x35234614800 wrote=1 fov=39.4 aim=(-0.0,81.7) head=(-127.3,955.3,64.0)
-20:25:46 | aim target=0x352356EC800 wrote=1 fov=0.0 aim=(-0.0,121.3) head=(-637.1,955.9,64.1)
-20:25:47 | aim target=0x35233B9F000 wrote=1 fov=0.0 aim=(-0.0,-150.8) head=(-955.1,-127.5,64.1)
-20:25:47 | aim held: no target fov=90.0 closest=108.7 eye=(-225.8,279.5,64.0)
-20:25:48 | aim target=0x35234614800 wrote=1 fov=0.0 aim=(-0.0,33.4) head=(509.3,764.9,64.1)
-20:25:49 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=M4A4
-20:25:49 | players listed: 8 enemies: 8
-20:25:49 | aim target=0x35232B2C800 wrote=1 fov=0.0 aim=(0.0,38.1) head=(637.1,956.1,63.9)
-20:25:50 | aim target=0x35234E53000 wrote=1 fov=0.0 aim=(-0.0,-135.5) head=(-771.3,-256.8,64.2)
-20:25:51 | aim target=0x35232B2C800 wrote=1 fov=0.0 aim=(0.0,45.3) head=(254.0,763.7,63.9)
-20:25:52 | aim target=0x3523322C800 wrote=1 fov=0.0 aim=(-0.0,13.1) head=(764.5,509.8,64.2)
-20:25:53 | aim target=0x3523370E000 wrote=1 fov=0.0 aim=(-0.1,-130.6) head=(-573.7,-125.8,64.8)
-20:25:54 | aim target=0x3523370E000 wrote=1 fov=0.0 aim=(0.0,-130.4) head=(-571.9,-127.5,64.0)
-20:25:56 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=M4A4
-20:25:56 | players listed: 12 enemies: 12
-20:26:00 | END pressed — unloading
-20:26:00 | shutting down
+========== FSOC START 2026-12-12 20:29:17 ==========
+20:29:17 | main_thread started
+20:29:17 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
+20:29:17 | waiting for client.dll / engine2.dll ...
+20:29:17 | modules found, sleeping 1.5s for init
+20:29:19 | client.dll base = 0x7FFB5ABF0000
+20:29:19 | engine2.dll base = 0x7FFB6FE20000
+20:29:19 | dwEntityList = 0x7FFB5D3045B0
+20:29:19 | dwLocalPlayerPawn = 0x7FFB5D14EAB8
+20:29:19 | entity stride selected 0x70 (players found=0)
+20:29:19 | probe pawn=0x351EB0F3800 hp=100 team=3 life=0
+20:29:19 | probe sceneNode=0x351C38AF080
+20:29:19 | probe abs=-152.9 -334.9 45.0 | b6=-155.7 -335.4 105.2 | b7=-155.4 -330.9 108.7 | aimHead=-155.4 -330.9 108.7
+20:29:19 | probe bones b0=-152.9 -334.9 45.0 | b8=-156.6 -333.7 101.7 | b9=-163.3 -334.7 101.2
+20:29:19 | probe legs b22=-142.4 -342.8 49.4 | b23=-155.4 -338.5 99.5 | b24=-159.6 -320.6 103.3 | b25=-157.9 -328.0 109.5
+20:29:19 | probe weaponServices=0x351C3BE2000 wep=M4A4
+20:29:19 | probe entities: total=468 with_hp=1 T=1 CT=0 highest=892
+20:29:19 | config loaded
+20:29:19 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
+20:29:19 | menu created — INSERT toggle, END unload, drag to move
+20:29:19 | timer 1ms
+20:29:19 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=M4A4
+20:29:19 | players listed: 12 enemies: 12
+20:29:20 | menu hidden
+20:29:26 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=M4A4
+20:29:26 | players listed: 12 enemies: 12
+20:29:32 | END pressed — unloading
+20:29:32 | shutting down
 ========== FSOC STOP ==========
