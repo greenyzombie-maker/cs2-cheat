@@ -1,100 +1,64 @@
 
-========== FSOC START 2026-12-12 20:33:27 ==========
-20:33:27 | main_thread started
-20:33:27 | log file: C:\Users\EthanShadowX\Downloads\fsoc_internal_visuals\fsoc_internal\bin\x64\Debug\fsoc_log.txt
-20:33:27 | waiting for client.dll / engine2.dll ...
-20:33:27 | modules found, sleeping 1.5s for init
-20:33:28 | client.dll base = 0x7FFB5ABF0000
-20:33:28 | engine2.dll base = 0x7FFB6FE20000
-20:33:28 | dwEntityList = 0x7FFB5D3045B0
-20:33:28 | dwLocalPlayerPawn = 0x7FFB5D14EAB8
-20:33:28 | entity stride selected 0x70 (players found=0)
-20:33:29 | probe pawn=0x351EB0F3800 hp=100 team=3 life=0
-20:33:29 | probe sceneNode=0x351C38AF080
-20:33:29 | probe abs=6.4 -115.3 0.0 | b6=6.6 -118.5 59.7 | b7=2.1 -119.0 63.4 | aimHead=2.1 -119.0 63.4
-20:33:29 | bones 0=(0,0,0) 1=(6,-1,38) 2=(6,-1,39) 3=(5,-1,43) 4=(4,-1,48) 5=(3,-2,54) 6=(0,-3,60)
-20:33:29 | bones 7=(-4,-4,63) 8=(-1,-4,56) 9=(-0,-11,56) 10=(-6,-17,47) 11=(-16,-11,49) 12=(-2,-2,56) 13=(-0,5,58)
-20:33:29 | bones 14=(-3,11,49) 15=(-8,1,48) 16=(9,6,52) 17=(6,-5,35) 18=(-6,-6,21) 19=(-8,-2,5) 20=(4,3,34)
-20:33:29 | bones 21=(11,3,18) 22=(26,2,11) 23=(3,-2,54) 24=(-12,-4,53) 25=(-7,-7,64) 26=(-8,-4,64) 27=(-731,-688,0)
-20:33:29 | bones 28=(2,-3,63)
-20:33:29 | probe weaponServices=0x351C3BE2000 wep=AK47
-20:33:29 | probe entities: total=468 with_hp=1 T=1 CT=0 highest=892
-20:33:29 | config loaded
-20:33:29 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
-20:33:29 | menu created — INSERT toggle, END unload, drag to move
-20:33:29 | timer 1ms
-20:33:29 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:33:29 | players listed: 12 enemies: 12
-20:33:30 | menu hidden
-20:33:36 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:33:36 | players listed: 12 enemies: 12
-20:33:36 | aim target=0x35234E53000 wrote=1 fov=71.4 aim=(-0.0,48.1) head=(-127.1,444.5,64.1)
-20:33:37 | aim target=0x35233B9F000 wrote=1 fov=0.0 aim=(-0.0,169.5) head=(-572.3,381.3,64.0)
-20:33:38 | aim target=0x35234030000 wrote=1 fov=0.0 aim=(-0.0,74.0) head=(-0.3,1147.4,64.1)
-20:33:39 | aim target=0x352352D9800 wrote=1 fov=42.7 aim=(0.0,168.2) head=(-1147.3,509.3,64.0)
-20:33:43 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:33:43 | players listed: 12 enemies: 12
-20:33:47 | menu shown
-20:33:50 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:33:50 | players listed: 12 enemies: 12
-20:33:55 | menu hidden
-20:33:57 | aim target=0x35234614800 wrote=1 fov=44.6 aim=(-0.1,140.3) head=(-444.5,126.9,64.2)
-20:33:57 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:33:57 | players listed: 11 enemies: 11
-20:33:58 | aim target=0x35234030000 wrote=1 fov=0.2 aim=(-0.0,-174.0) head=(-763.5,-0.1,64.1)
-20:33:59 | aim target=0x352356EC800 wrote=1 fov=0.1 aim=(-0.0,-99.1) head=(-381.4,-572.2,64.1)
-20:34:00 | aim target=0x352352D9800 wrote=1 fov=0.0 aim=(-0.0,153.7) head=(-1147.9,510.1,64.1)
-20:34:01 | aim target=0x351F5E4C000 wrote=1 fov=0.0 aim=(-0.1,-4.3) head=(763.7,0.2,64.3)
-20:34:05 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:34:05 | players listed: 12 enemies: 12
-20:34:06 | menu shown
-20:34:11 | menu hidden
-20:34:12 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:34:12 | players listed: 12 enemies: 12
-20:34:20 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:34:20 | players listed: 12 enemies: 12
-20:34:27 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:34:27 | players listed: 12 enemies: 12
-20:34:34 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:34:34 | players listed: 12 enemies: 12
-20:34:41 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:34:41 | players listed: 12 enemies: 12
-20:34:48 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:34:48 | players listed: 12 enemies: 12
-20:34:55 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:34:55 | players listed: 12 enemies: 12
-20:35:02 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:02 | players listed: 12 enemies: 12
-20:35:04 | aim target=0x351F5E4C000 wrote=1 fov=17.6 aim=(-0.0,3.1) head=(763.4,0.1,64.2)
-20:35:09 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:09 | players listed: 12 enemies: 12
-20:35:16 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:16 | players listed: 12 enemies: 12
-20:35:23 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:23 | players listed: 12 enemies: 12
-20:35:30 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:30 | players listed: 12 enemies: 12
-20:35:37 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:37 | players listed: 12 enemies: 12
-20:35:44 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:44 | players listed: 12 enemies: 12
-20:35:51 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:51 | players listed: 12 enemies: 12
-20:35:58 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:35:58 | players listed: 12 enemies: 12
-20:36:05 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:36:05 | players listed: 12 enemies: 12
-20:36:12 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:36:12 | players listed: 12 enemies: 12
-20:36:19 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:36:19 | players listed: 12 enemies: 12
-20:36:26 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:36:26 | players listed: 12 enemies: 12
-20:36:33 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:36:33 | players listed: 12 enemies: 12
-20:36:40 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:36:40 | players listed: 12 enemies: 12
-20:36:47 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:36:47 | players listed: 12 enemies: 12
-20:36:54 | local pawn=0x351EB0F3800 hp=100 team=3 alive=1 weapon=AK47
-20:36:54 | players listed: 12 enemies: 12
+========== FSOC START 2026-12-13 05:08:40 ==========
+05:08:40 | external started
+05:08:40 | log file: C:\Users\EthanShadowX\Downloads\fsoc_external_fov_lock\fsoc\fsoc_external\bin\x64\Release\fsoc_log.txt
+05:08:40 | waiting for cs2.exe / client.dll ...
+05:08:40 | pid=9464
+05:08:40 | client.dll base = 0x7FFB46890000
+05:08:40 | engine2.dll base = 0x7FFBEC800000
+05:08:41 | probe pawn=0x4514C02F000 hp=100 team=3 life=0
+05:08:41 | probe sceneNode=0x45130B6F080
+05:08:41 | probe abs=182.2 2439.0 -121.0 | b6=183.3 2441.1 -61.0 | b7=187.1 2439.2 -57.1 | aimHead=187.1 2439.2 -57.1
+05:08:41 | bones 0=(0,0,-0) 1=(-3,6,38) 2=(-3,6,39) 3=(-3,5,43) 4=(-2,4,48) 5=(-1,4,54) 6=(1,2,60)
+05:08:41 | bones 7=(5,0,64) 8=(3,2,57) 9=(5,9,56) 10=(11,8,46) 11=(12,-3,46) 12=(2,0,57) 13=(-4,-4,56)
+05:08:41 | bones 14=(-6,-9,46) 15=(5,-7,43) 16=(-11,2,51) 17=(0,8,35) 18=(11,6,21) 19=(11,9,4) 20=(-5,2,35)
+05:08:41 | bones 21=(-6,-6,19) 22=(-13,-2,4) 23=(-1,4,54) 24=(11,-7,46) 25=(9,0,65) 26=(8,-2,64) 27=(998,-115,73)
+05:08:41 | bones 28=(-0,3,63)
+05:08:41 | probe weaponServices=0x451A37F9000 wep=P2000
+05:08:41 | probe entities: total=234 with_hp=19 T=9 CT=10 highest=2048
+05:08:41 | config loaded
+05:08:41 | ESP overlay ready (window-sync, thick skeleton, thickness cfg)
+05:08:41 | ESP overlay ready (external)
+05:08:41 | menu created — INSERT toggle, END quit
+05:08:41 | timer 1ms
+05:08:41 | local pawn=0x4514C02F000 hp=100 team=3 alive=1 weapon=P2000
+05:08:42 | aim lock=0x450FF44C800 wrote=1 fov=28.0 aim=(-3.5,-99.2)
+05:08:43 | aim lock=0x450FF44C800 wrote=1 fov=2.6 aim=(-3.5,-99.3)
+05:08:44 | aim lock=0x450FF44C800 wrote=1 fov=0.1 aim=(-3.5,-99.2)
+05:08:49 | local pawn=0x4514C02F000 hp=100 team=3 alive=1 weapon=P2000
+05:08:49 | aim held: no target inside fov=1.0 closest=3.1
+05:08:50 | aim lock=0x450FF44C800 wrote=1 fov=0.9 aim=(-2.3,-93.0)
+05:08:50 | aim held: no target inside fov=1.0 closest=1.2
+05:08:51 | aim held: no target inside fov=1.0 closest=2.2
+05:08:51 | aim lock=0x450FE9DE000 wrote=1 fov=1.0 aim=(-3.1,-131.2)
+05:08:52 | aim lock=0x450FE9DE000 wrote=1 fov=0.3 aim=(-4.6,-131.5)
+05:08:53 | aim lock=0x450FE9DE000 wrote=1 fov=0.4 aim=(-4.8,-129.9)
+05:08:54 | aim held: no target inside fov=1.0 closest=1.0
+05:08:55 | aim lock=0x450FE9DE000 wrote=1 fov=0.9 aim=(-5.7,-119.7)
+05:08:57 | local pawn=0x4514C02F000 hp=100 team=3 alive=1 weapon=P2000
+05:08:58 | aim lock=0x450FE9DE000 wrote=1 fov=16.0 aim=(1.1,-93.8)
+05:08:59 | aim lock=0x450FE9DE000 wrote=1 fov=1.0 aim=(3.5,-97.3)
+05:09:04 | aim lock=0x450FF44C800 wrote=1 fov=0.5 aim=(-5.7,-76.7)
+05:09:05 | aim lock=0x450FF44C800 wrote=1 fov=0.1 aim=(-6.4,-71.3)
+05:09:05 | local pawn=0x4514C02F000 hp=100 team=3 alive=1 weapon=P2000
+05:09:06 | aim lock=0x450FF44C800 wrote=1 fov=6.0 aim=(-6.2,-60.7)
+05:09:07 | aim lock=0x450FF44C800 wrote=1 fov=0.6 aim=(-5.3,-55.6)
+05:09:10 | aim lock=0x450FF44C800 wrote=1 fov=2.5 aim=(-2.1,-51.8)
+05:09:11 | aim lock=0x450FF44C800 wrote=1 fov=0.3 aim=(0.1,-46.2)
+05:09:12 | aim lock=0x450FF44C800 wrote=1 fov=1.5 aim=(0.1,-37.8)
+05:09:12 | local pawn=0x4514C02F000 hp=100 team=3 alive=1 weapon=P2000
+05:09:13 | aim held: no target inside fov=18.9 closest=64.3
+05:09:17 | aim lock=0x451877AA000 wrote=1 fov=1.1 aim=(0.1,-150.9)
+05:09:18 | aim lock=0x451877AA000 wrote=1 fov=1.6 aim=(-0.6,-162.3)
+05:09:19 | local pawn=0x4514C02F000 hp=100 team=3 alive=1 weapon=P2000
+05:09:19 | aim lock=0x451877AA000 wrote=1 fov=6.2 aim=(-0.6,-176.6)
+05:09:25 | local pawn=0x4514C02F000 hp=24 team=3 alive=1 weapon=P2000
+05:09:27 | aim lock=0x45112447800 wrote=1 fov=1.0 aim=(0.0,57.1)
+05:09:28 | aim lock=0x45112447800 wrote=1 fov=0.1 aim=(0.9,51.9)
+05:09:29 | aim lock=0x45112447800 wrote=1 fov=0.1 aim=(0.4,46.8)
+05:09:29 | aim held: no target inside fov=18.9 closest=999.0
+05:09:30 | aim held: no target inside fov=18.9 closest=999.0
+05:09:31 | local pawn=0x4514C02F000 hp=24 team=3 alive=1 weapon=P2000
+05:09:34 | END — exit
+05:09:34 | shutting down
+========== FSOC STOP ==========
